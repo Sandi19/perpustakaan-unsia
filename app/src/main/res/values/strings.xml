@@ -1,0 +1,10 @@
+<resources>
+    <string name="app_name">Perpustakaan UNSIA</string>
+    <string name="app_subtitle">Sistem Informasi Perpustakaan</string>
+    <string name="app_tagline">Membangun Budaya Membaca</string>
+
+    <!-- Bottom navigation -->
+    <string name="menu_beranda">Beranda</string>
+    <string name="menu_pinjaman">Pinjaman</string>
+    <string name="menu_profil">Profil</string>
+</resources>
